@@ -1,0 +1,1 @@
+print("deepak\nBSC.COMPUTER SCIENCE\n Smt.KG Mittal college malad west")
